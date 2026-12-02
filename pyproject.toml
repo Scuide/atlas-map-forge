@@ -16,6 +16,7 @@ dependencies = [
     "Pillow>=9.2",
     "scikit-image>=0.19",
     "etcpak>=0.9.8",
+    "py7zr>=0.20",          # .sd7 map archives (Beyond All Reason)
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -24,7 +25,7 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-app = ["pywebview>=5.0", "py7zr>=0.20"]
+app = ["pywebview>=5.0"]
 test = ["pytest>=7", "pytest-xdist>=3", "lupa>=2.0"]
 
 [project.urls]

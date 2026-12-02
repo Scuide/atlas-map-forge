@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- py7zr is now a regular dependency: maps for Beyond All Reason are always packed as `.sd7`, also from the command line (before, a plain `pip install` fell back to `.sdz`, and the CI tests failed).
+
 ## 0.6.0 - Beyond All Reason (experimental)
 
 - BAR maps follow BAR's map checklist: `.sd7` archive, wind at most 30, tidal at most 25, sun over the northern half of the map, splat distribution with power-of-two sides (at least 2048).
